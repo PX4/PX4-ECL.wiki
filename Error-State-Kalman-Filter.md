@@ -1,9 +1,6 @@
 # Core Concept
 
-The filter uses 24 states - XYZ attitude error, NED, velocity, NED position, XYZ gyro bias, XYZ gyro scale factor, Z accel bias, NED magnetic field, XYZ magnetometer offset, NE wind velocity
-
-The attitude is represented using an angle error vector, based on the method proposed by the following paper:
-    Mark E. Pittelkau.  "Rotation Vector in Attitude Estimation", Journal of Guidance, Control, and Dynamics, Vol. 26, No. 6 (2003), pp. 855-860.
+The filter uses 24 states: q0 ... q3 attitude quaternions, NED velocity, NED position, IMU XYZ delta angle bias, IMU XYZ delta velocity bias, NED magnetic field, XYZ magnetometer offset, NE wind velocity
 
 IMU measurements are represented as delta angles and delta velocities and are used as control inputs NOT observations.
 
