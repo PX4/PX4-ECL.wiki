@@ -33,9 +33,9 @@ IMU data is used by the state and covariance prediction steps, it is not used as
 
 The EKF interface provides access to a number of tuning parameters via the parameters struct. The struct address can be accessed via the getParamHandle() function.
 
-A short descriptions for each parameter follows its declaration here: 
+A short description for each parameter follows its declaration in
 
-https://github.com/PX4/ecl/blob/master/EKF/common.h#L173
+https://github.com/PX4/ecl/blob/master/EKF/common.h
 
 Default values are specified in the constructor.
 
