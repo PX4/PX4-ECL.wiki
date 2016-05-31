@@ -20,12 +20,12 @@ https://github.com/PX4/ecl/blob/master/matlab/scripts/Inertial%20Nav%20EKF/Gener
 
 The EKF is able to fuse data from the following sensor types:
 
--GPS - NE position, NED velocity and height
--Altimeter
--Magnetometer
--Range finder - downwards looking aligned with the Z body axis
--Optical flow - downwards looking sensor aligned with the Z body axis
--External vision system: quaternion (currently used for yaw only) and NED position
+*GPS, NE position, NED velocity and height
+*Altimeter
+*Magnetometer
+*Range finder, downwards looking aligned with the Z body axis
+*Optical flow, downwards looking sensor aligned with the Z body axis
+*External vision system, quaternion (currently used for yaw only) and NED position
 
 IMU data is used by the state and covariance prediction steps, it is not used as an observation. IMU data must be converted to delta angles and delta velocities before it can be used by the EKF. It is assumed that any coning and skulling corrections required have already been applied to the data before it is used by the EKF.
 
